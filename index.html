@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In Loving Memory — Sarah Yan</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ── page-specific overrides ── */
+
+    .project-header {
+      padding: 18px 0 14px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .back {
+      font-size: 10px;
+      color: var(--dim);
+      letter-spacing: 0.05em;
+      transition: color 0.12s;
+    }
+    .back:hover { color: var(--ink); }
+    .back::before { content: '← '; }
+
+    .project-nav {
+      display: flex;
+      gap: 14px;
+    }
+    .project-nav a {
+      font-size: 10px;
+      color: var(--dim);
+      letter-spacing: 0.05em;
+      transition: color 0.12s;
+    }
+    .project-nav a:hover { color: var(--ink); }
+
+    /* title block */
+    .project-title-block {
+      padding: 22px 0 16px;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 22px 1fr;
+      gap: 0 10px;
+      align-items: start;
+    }
+
+    .project-num {
+      font-size: 9px;
+      color: var(--red);
+      letter-spacing: 0.08em;
+      padding-top: 5px;
+    }
+
+
+    .project-name {
+      font-size: clamp(1.6rem, 6vw, 2.8rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .project-meta span {
+      font-size: 9.5px;
+      color: var(--dim);
+      letter-spacing: 0.05em;
+    }
+
+    .project-meta .tag { color: var(--dim); }
+
+    /* video */
+    .video-wrap {
+      margin: 20px 0 0;
+      background: #1a1612;
+      width: 100%;
+      line-height: 0;
+    }
+
+    .video-wrap video {
+      width: 100%;
+      display: block;
+      max-height: 70vh;
+      object-fit: contain;
+    }
+
+    /* description */
+    .project-body {
+      padding: 18px 0 0;
+      display: grid;
+      grid-template-columns: 22px 1fr;
+      gap: 0 10px;
+    }
+
+    .project-body-text {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .project-body-text p {
+      font-size: 10.5px;
+      color: var(--dim);
+      line-height: 1.85;
+      max-width: 400px;
+    }
+
+    .project-body-text p.note {
+      font-size: 9.5px;
+      color: var(--line);
+      font-style: italic;
+      margin-top: 4px;
+    }
+
+    /* next project nudge */
+    .next-project {
+      border-top: 1px solid var(--line);
+      margin-top: 28px;
+      padding: 14px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .next-project span {
+      font-size: 9px;
+      color: var(--dim);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .next-project a {
+      font-size: 11px;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      transition: color 0.12s;
+    }
+    .next-project a:hover { color: var(--red); }
+    .next-project a::after { content: ' →'; color: var(--red); }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="project-header">
+      <a href="index.html" class="back">sarah yan</a>
+      <nav class="project-nav">
+        <a href="index.html">work</a>
+        <a href="#">about</a>
+        <a href="#">contact</a>
+      </nav>
+    </header>
+
+    <section class="project-title-block">
+      <span class="project-num">02</span>
+      <div class="project-info">
+        <h1 class="project-name">In Loving<br>Memory</h1>
+        <div class="project-meta">
+          <span class="tag">3-d</span>
+          <span class="tag">archive</span>
+          <span class="tag">narrative</span>
+          <span>interactive 1 — 2025/26</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="video-wrap">
+      <video controls playsinline>
+        <source src="In Loving Memory_Sarah.mp4" type="video/mp4">
+        your browser doesn't support video.
+      </video>
+    </div>
+
+    <section class="project-body">
+      <span></span>
+      <div class="project-body-text">
+        <p>
+          a funeral gallery for sarah — someone else's sarah.
+          a three-dimensional excavation of a life: photographs, objects,
+          and the negative space between what is remembered and what is lost.
+        </p>
+        <p class="note">
+          3-d environment · interactive 1 · cca · 2026
+        </p>
+      </div>
+    </section>
+
+    <div class="next-project">
+      <span>next</span>
+      <a href="project1.html">CSS Typeface</a>
+    </div>
+
+    <footer>
+      <span class="dim">© 2026 sarah</span>
+      <div>
+        <a href="#">resume</a>
+        <a href="#">ig</a>
+        <a href="#">email</a>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
